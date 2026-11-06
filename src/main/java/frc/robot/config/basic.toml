@@ -1,0 +1,31 @@
+
+[speed]
+# meters per second
+# Speed the robot goes when the joystick is fully forwards
+max_robot_speed_MPS = 16
+
+
+# --- TEMPLATE CODE ---
+
+# - Drum Shooter -
+# [shooter]
+# # rotations per second
+# # Speed of the shooter drum
+# flywheel.speed_RPS = 150
+
+# # degrees
+# # Maximum angle the hood can be at before breaking
+# hood.max_angle_DEG = 75
+# # degrees
+# # Minimum angle the hood can be at before breaking
+# hood.min_angle_DEG = 50
+# # degrees
+# # Angle the hood starts at when powered on
+# hood.starting_angle_DEG = 50
+
+# # degrees
+# # setpoint positions for the hood
+# hood.setpoint.high_DEG = 70
+# hood.setpoint.middle_DEG = 60
+# hood.setpoint.low_DEG = 50
+

@@ -1,0 +1,8 @@
+
+[mechanisms]
+motor.shooter.flywheel.left = 0
+motor.shooter.flywheel.right = 0
+motor.shooter.angle = 0
+
+motor.indexers = 0
+motor.intake.arm = 0
